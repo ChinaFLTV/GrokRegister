@@ -1,3 +1,5 @@
+
+
 # GrokRegister
 
 [English](README.en.md)
@@ -23,7 +25,7 @@ pip install -r requirements.txt
 python register.py --warm-profile
 
 # 4. 注册
-python register.py              # 使用 config.toml 中的 total / workers
+python register.py              # 默认使用 config.toml 中的 total / workers（可用 -n/--total、-w/--workers 覆盖）
 ```
 
 ---
